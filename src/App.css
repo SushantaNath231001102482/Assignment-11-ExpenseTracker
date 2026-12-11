@@ -1,0 +1,536 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* =====================================
+   GLOBAL RESET
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  height: auto;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  height: auto;
+  font-family: 'Inter', sans-serif;
+  background: #090c14;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+#root {
+  min-height: 100vh;
+  height: auto;
+  overflow: visible;
+}
+
+/* =====================================
+   MAIN APP
+===================================== */
+
+.app-shell {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  overflow: visible;
+  overflow-x: clip;
+  background: #090c14;
+  color: #f8fafc;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* =====================================
+   TOP NAVBAR
+===================================== */
+
+.topbar {
+  position: static !important;
+  top: auto !important;
+  bottom: auto !important;
+  transform: none !important;
+  z-index: auto !important;
+
+  width: 100%;
+  background: #090c14 !important;
+  border-bottom: 1px solid #202434;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+
+.toolbar {
+  max-width: 1500px;
+  width: 100%;
+  min-height: 76px !important;
+  margin: auto;
+  padding: 8px 24px !important;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  position: relative;
+  flex-wrap: wrap;
+}
+
+/* =====================================
+   CENTER NAVIGATION
+===================================== */
+
+.top-navigation {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #151925;
+  border: 1px solid #292f40;
+  border-radius: 30px;
+  padding: 4px;
+  z-index: 2;
+}
+
+.top-navigation .MuiIconButton-root {
+  width: 40px;
+  height: 40px;
+  color: #9ca3b7;
+  border-radius: 12px;
+  transition: all 0.25s ease;
+}
+
+.top-navigation .MuiIconButton-root:hover {
+  background: #292f40;
+  color: white;
+}
+
+.top-navigation .nav-active {
+  color: #fff !important;
+  background: linear-gradient(135deg, #a855f7, #6339ee) !important;
+  box-shadow: 0 0 18px rgba(139, 92, 246, 0.5);
+}
+
+/* =====================================
+   THEME BUTTON
+===================================== */
+
+.theme-toggle {
+  background: #171d2b !important;
+  color: #c4b5fd !important;
+  border: 1px solid #30374a !important;
+  transition: all 0.25s ease !important;
+}
+
+.theme-toggle:hover {
+  background: #292653 !important;
+  transform: rotate(12deg);
+}
+
+/* =====================================
+   DASHBOARD CONTAINER
+===================================== */
+
+.app-shell > .MuiContainer-root {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 32px 24px;
+
+  overflow: visible !important;
+}
+
+/* =====================================
+   DASHBOARD HEADING
+===================================== */
+
+.page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 8px 0 25px;
+}
+
+.page-heading h4 {
+  color: #f8fafc;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+
+.page-heading .MuiTypography-body1 {
+  color: #8992a8;
+}
+
+.date-badge {
+  background: #171d2b !important;
+  color: #d5d9e7 !important;
+  border: 1px solid #30374a;
+  padding: 7px 12px;
+}
+
+/* =====================================
+   METRIC CARDS
+===================================== */
+
+.metric-card,
+.panel {
+  background: #151923 !important;
+  border: 1px solid #242b3a !important;
+  border-radius: 19px !important;
+  color: #f8fafc !important;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.18) !important;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease !important;
+}
+
+.metric-card {
+  min-height: 145px;
+  height: 100%;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.metric-card:hover {
+  transform: translateY(-4px);
+  border-color: #7956e8 !important;
+  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.15) !important;
+}
+
+.metric-card h4 {
+  color: #fff;
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.metric-card .MuiTypography-body2 {
+  color: #9ba3b5;
+}
+
+/* =====================================
+   FILTER PANEL
+===================================== */
+
+.filter-heading h6,
+.panel h6 {
+  color: #f5f3ff;
+}
+
+.filter-heading .MuiTypography-body2 {
+  color: #929bad;
+}
+
+.MuiTextField-root,
+.MuiFormControl-root {
+  width: 100%;
+}
+
+.MuiOutlinedInput-root {
+  min-height: 46px;
+  color: #e5e7eb !important;
+  background: #101522 !important;
+  border-radius: 11px !important;
+}
+
+.MuiOutlinedInput-notchedOutline {
+  border-color: #30394c !important;
+}
+
+.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #8b5cf6 !important;
+}
+
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #9b6cff !important;
+}
+
+.MuiInputLabel-root {
+  color: #a1a9bb !important;
+}
+
+.MuiInputBase-input {
+  color: #f1f5f9 !important;
+}
+
+.MuiSelect-icon {
+  color: #cbd5e1 !important;
+}
+
+.MuiButton-root {
+  border-radius: 10px !important;
+  font-weight: 700 !important;
+  color: #bca7ff;
+}
+
+.MuiButton-root:hover {
+  background: rgba(139, 92, 246, 0.13) !important;
+}
+
+/* =====================================
+   CHART PANELS
+===================================== */
+
+.chart-panel {
+  height: 100%;
+  width: 100%;
+  min-width: 0;
+}
+
+.chart-panel .MuiCardContent-root {
+  padding: 20px;
+}
+
+.chart-panel .recharts-responsive-container {
+  width: 100% !important;
+}
+
+/* =====================================
+   STATUS CHIPS
+===================================== */
+
+.MuiChip-root {
+  font-weight: 700 !important;
+}
+
+/* =====================================
+   TABLE
+===================================== */
+
+.MuiTableContainer-root {
+  border-radius: 13px;
+}
+
+.MuiTableHead-root .MuiTableCell-root {
+  background: #202638 !important;
+  color: #aeb8ca !important;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.MuiTableCell-root {
+  color: #e2e8f0 !important;
+  border-bottom: 1px solid #293144 !important;
+  padding: 15px !important;
+}
+
+.MuiTableBody-root .MuiTableRow-root:hover {
+  background: #202638 !important;
+}
+
+/* =====================================
+   DROPDOWN
+===================================== */
+
+.MuiMenu-paper {
+  background: #1b2232 !important;
+  color: white !important;
+}
+
+.MuiMenuItem-root {
+  color: #e5e7eb !important;
+}
+
+.MuiMenuItem-root:hover {
+  background: #303951 !important;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.app-shell > .MuiContainer-root > .MuiTypography-caption {
+  color: #707b91 !important;
+}
+
+/* =====================================
+   LIGHT THEME
+===================================== */
+
+.app-shell:not(.dark-theme) {
+  background: #f4f6fb;
+  color: #1e293b;
+}
+
+.app-shell:not(.dark-theme) .topbar {
+  background: #fff !important;
+  color: #1e293b !important;
+  border-color: #e5e7eb;
+}
+
+.app-shell:not(.dark-theme) .metric-card,
+.app-shell:not(.dark-theme) .panel {
+  background: #fff !important;
+  color: #1e293b !important;
+  border-color: #e8eaf2 !important;
+}
+
+.app-shell:not(.dark-theme) .page-heading h4,
+.app-shell:not(.dark-theme) .metric-card h4,
+.app-shell:not(.dark-theme) .panel h6 {
+  color: #172554 !important;
+}
+
+.app-shell:not(.dark-theme) .page-heading .MuiTypography-body1 {
+  color: #64748b;
+}
+
+.app-shell:not(.dark-theme) .MuiTableCell-root {
+  color: #334155 !important;
+  border-color: #edf0f5 !important;
+}
+
+.app-shell:not(.dark-theme) .MuiTableHead-root .MuiTableCell-root {
+  background: #f2f3fb !important;
+}
+
+.app-shell:not(.dark-theme) .MuiTableBody-root .MuiTableRow-root:hover {
+  background: #f1f5f9 !important;
+}
+
+.app-shell:not(.dark-theme) .MuiOutlinedInput-root {
+  background: #fff !important;
+  color: #1e293b !important;
+}
+
+.app-shell:not(.dark-theme) .MuiInputBase-input {
+  color: #1e293b !important;
+}
+
+.app-shell:not(.dark-theme) .top-navigation {
+  background: #eef0f7;
+  border-color: #dce1ed;
+}
+
+.app-shell:not(.dark-theme) .top-navigation .MuiIconButton-root {
+  color: #64748b;
+}
+
+.app-shell:not(.dark-theme) .top-navigation .nav-active {
+  color: #fff !important;
+}
+
+/* =====================================
+   SECTION SCROLLING
+===================================== */
+
+#dashboard,
+#analytics,
+#orders,
+#customers {
+  scroll-margin-top: 20px;
+}
+
+/* =====================================
+   FULL WIDTH GRID
+===================================== */
+
+.MuiGrid-container {
+  width: 100%;
+}
+
+.panel {
+  width: 100%;
+  min-width: 0;
+}
+
+/* =====================================
+   RESPONSIVE - TABLET
+===================================== */
+
+@media (max-width: 1050px) {
+  .toolbar {
+    justify-content: space-between;
+  }
+
+  .top-navigation {
+    position: static;
+    transform: none;
+    margin: 0 auto;
+    order: 3;
+  }
+}
+
+/* =====================================
+   RESPONSIVE - MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+  .toolbar {
+    padding: 12px !important;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .brand-section,
+  .admin-section {
+    justify-content: center;
+  }
+
+  .top-navigation {
+    position: static;
+    transform: none;
+    order: 3;
+    width: fit-content;
+    margin: 0 auto;
+  }
+
+  .top-navigation .MuiIconButton-root {
+    width: 36px;
+    height: 36px;
+  }
+
+  .app-shell > .MuiContainer-root {
+    padding: 22px 14px;
+  }
+
+  .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .page-heading h4 {
+    font-size: 23px;
+  }
+
+  .MuiTable-root {
+    min-width: 750px;
+  }
+
+  .MuiTableContainer-root {
+    overflow-x: auto;
+  }
+
+  .chart-panel .MuiCardContent-root {
+    padding: 14px;
+  }
+}
+/* Force navbar to scroll with the page */
+.topbar {
+  position: static !important;
+  top: auto !important;
+  bottom: auto !important;
+  z-index: 1 !important;
+}
+.topbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1200 !important;
+  width: 100%;
+}
